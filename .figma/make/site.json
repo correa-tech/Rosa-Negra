@@ -1,0 +1,10 @@
+{
+  "description": "Showcases a tattoo artist's portfolio and studio through a sleek black-and-white landing page, providing visitors a clear view of their work and space.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
